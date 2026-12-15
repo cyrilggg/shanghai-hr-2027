@@ -76,6 +76,7 @@ const search=document.querySelector('input'),list=document.querySelector('#list'
 
 function show(){
 const results=jobs.filter(j=>[j[0],j[1],j[3]].join(' ').toLowerCase().includes(search.value.trim().toLowerCase()))
+document.querySelector('nav i').textContent=results.length
 list.replaceChildren()
 for(const [company,job,score,tag,url] of results){
 
