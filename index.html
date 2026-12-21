@@ -58,10 +58,6 @@ section button[aria-selected=true]{background:#144d43;color:white}
 section button[aria-selected=true] i{background:#ffffff24;color:white}
 a time{font-size:12px;color:#61756e;display:flex;gap:6px;align-items:center;white-space:nowrap}
 mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#08724a;padding:0 5px;border-radius:4px}
-.closed,.closed:hover{background:#f6f7f6;color:#7a8380;cursor:default}
-.closed b,.closed span{color:#737e79}
-.closed u{filter:grayscale(1);opacity:.55}
-.closed span{font-size:12px;background:#e8ece9;border-radius:5px;padding:3px 8px}
 @media(min-width:751px){.row{grid-template-columns:24% 35% 15% 16% 10%;padding:0 22px}u{font-size:15px}}
 @media(max-width:860px){nav{flex-wrap:wrap;gap:12px}section{width:100%;justify-content:space-between;gap:0}section button{font-size:14px;padding:9px 6px;gap:4px}label{width:100%}input{width:100%}}
 @media(max-width:750px){.row{grid-template-rows:auto auto auto;gap:5px 8px;padding:14px 16px}a time{grid-column:1;grid-row:3;font-size:11px}a span{grid-row:3;grid-column:2}em{grid-column:1/3;grid-row:2}u{grid-column:2;grid-row:1;margin:0;font-size:13px}}
@@ -70,7 +66,7 @@ mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#0872
 @media(max-width:750px){.group{padding:10px 16px}}
 </style></head>
 <body><main>
-<header><small>CAMPUS　 /　 CLASS OF 2027</small><h1>HR 校招手册</h1><time datetime="2026-12-18">更新于 2026.12.18 · 20:01</time><svg viewBox="0 0 420 220" fill="none" aria-hidden="true"><circle cx="313" cy="90" r="52" fill="#f4af7f"/><path fill="#103f3b" stroke="#91d4b9" stroke-width="2" d="M5 186H40V162H69V136H91V174H104L127 119V75L130 22L134 75V119L158 174H177V132H203V174H214V118L230 89L246 118V174H258V62H291L280 174H302Q300 80 331 19L352 25Q328 95 365 173H382V123H409V186H420M267 70H283L281 87H270ZM25 194H402M107 203H298M182 212H272"/><g fill="#103f3b" stroke="#91d4b9" stroke-width="2"><circle cx="130" cy="120" r="19"/><circle cx="130" cy="74" r="10"/><path d="M130 139V176M119 116H141M319 158Q307 93 339 33"/></g></svg></header>
+<header><small>CAMPUS　 /　 CLASS OF 2027</small><h1>HR 校招手册</h1><time datetime="2026-12-21">更新于 2026.12.21 · 22:54</time><svg viewBox="0 0 420 220" fill="none" aria-hidden="true"><circle cx="313" cy="90" r="52" fill="#f4af7f"/><path fill="#103f3b" stroke="#91d4b9" stroke-width="2" d="M5 186H40V162H69V136H91V174H104L127 119V75L130 22L134 75V119L158 174H177V132H203V174H214V118L230 89L246 118V174H258V62H291L280 174H302Q300 80 331 19L352 25Q328 95 365 173H382V123H409V186H420M267 70H283L281 87H270ZM25 194H402M107 203H298M182 212H272"/><g fill="#103f3b" stroke="#91d4b9" stroke-width="2"><circle cx="130" cy="120" r="19"/><circle cx="130" cy="74" r="10"/><path d="M130 139V176M119 116H141M319 158Q307 93 339 33"/></g></svg></header>
 <nav><section role="tablist" aria-label="工作城市"></section>
 <label><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="M13 13L18 18"/></svg><input type="search" aria-label="搜索公司或岗位" placeholder="搜索公司或岗位"></label></nav>
 <article role="tabpanel" id="panel"><div class="row head"><div>公司</div><div>岗位</div><div>匹配度</div><div>更新记录</div></div><div id="list"></div></article>
@@ -78,6 +74,9 @@ mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#0872
 // 公司、职位、匹配度、标签、官方 JD、记录日期、状态
 const byCity={
 sh:[
+["先声药业","人力资源管培生 · 人才招聘",5,"","https://wecruit.hotjob.cn/SU61458d83bef57c54dcb4e43f/pb/posDetail.html?postId=6abbc80e15a82a89c30d0f0b&postType=campus","2026-12-21","new"],
+["MiniMax","AI Talent Partner · 招聘运营",4,"","https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7670898993803970825/detail","2026-12-21","new"],
+["虹科电子","招聘专员",4,"","https://hkaco.zhiye.com/campus/detail?jobAdId=12ea40c4-b13c-41ac-823f-549ce67d7576","2026-12-21","new"],
 ["德州仪器 TI","人力资源培训生项目",5,"外企","https://careers.ti.com/en/sites/CX/jobs/preview/25011767/?location=Shanghai%2C+China&locationId=100001675428757&locationLevel=state&mode=location","2026-12-16","original"],
 ["博世 Bosch","JMP · HR Business Partner",4,"外企","https://jobs.bosch.com/zh-cn/job/REF302519B-jmp-human-resource-business-partner-c","2026-12-18","new"],
 ["携程集团","全球人力资源管培生",5,"","https://job.ctrip.com/#/campus/job-detail/MJ036687","2026-12-16","original"],
@@ -87,12 +86,12 @@ sh:[
 ["纳芯微电子","组织与人才发展专员",4,"","https://www.moseeker.com/position/index/pid/3480905","2026-12-18","new"],
 ["JOYIN 乐漾","人力资源管培生 · HRBP",4,"","https://careers.joyintoy.cn/869159/position/7685322885393582372/detail","2026-12-16","original"],
 ["JOYIN 乐漾","人力资源管培生 · 培训与发展",4,"","https://careers.joyintoy.cn/869159/position/7685339654275959076/detail","2026-12-16","original"],
-["科思创 Covestro","HR Trainee · 浦东",5,"外企","https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/HR-Trainee_JR-2026-02750-1","2026-12-18","pending"],
-["智元机器人","招聘运营",4,"","https://agirobot.jobs.feishu.cn/campusrecruitment/position/7700863209935538473/detail","2026-12-18","closed"],
-["沐瞳科技","招聘专员",4,"","https://moonton.jobs.feishu.cn/campus/m/position/7667878288485091638/detail","2026-12-18","closed"],
-["小鹏集团","招聘培训生",4,"","https://xiaopeng.jobs.feishu.cn/campus/m/position/7663476497911220522/detail","2026-12-18","closed"]
+["科思创 Covestro","HR Trainee · 浦东",5,"外企","https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/HR-Trainee_JR-2026-02750-1","2026-12-18","pending"]
 ],
 sz:[
+["广和通","人力管培生",5,"","https://fibocom.zhiye.com/campus/detail?jobAdId=0f47c546-9093-4dff-8ec3-bc9442e7749a","2026-12-21","new"],
+["华润数科","助理人力资源经理",5,"国企","https://wecruit.hotjob.cn/SU61bc040c0dcad45571a5e8fc/pb/posDetail.html?postId=6aacb484f0cfabf2b4c89416&postType=campus","2026-12-21","new"],
+["第一创业证券","人力资源岗 · 薪酬及数字化",4,"","https://wecruit.hotjob.cn/SU62061b902f9d245151c61b30/mc/detail?postId=6a9e2b0438cb5261fe56487a&recruitType=campus&distance=0","2026-12-21","new"],
 ["招商金科","人力资源专员",5,"国企","https://cmhk.zhiye.com/campus/detail?jobAdId=f5a52200-c938-41f7-bab8-b205ac584fbb","2026-12-18","new"],
 ["金蝶国际","HR 业务伙伴",5,"","https://app.mokahr.com/campus-recruitment/kingdeehr/166565#/job/5c7f5371-0255-4850-b611-06b2d08a7fae","2026-12-18","new"],
 ["JOYIN 乐漾","人力资源管培生 · 校招",5,"","https://careers.joyintoy.cn/869159/position/7685352384130451721/detail","2026-12-18","new"],
@@ -103,15 +102,18 @@ sz:[
 ["江波龙","培训专员",4,"","https://longsys.zhiye.com/campus/detail?jobAdId=49a9c962-e45f-4487-b9f8-54b2ae589c10","2026-12-18","new"]
 ],
 hz:[
+["炎魂网络","HR · 招聘及业务支持",5,"","https://app.mokahr.com/campus_apply/yanhun/24017#/job/2ce90105-0e61-4f97-96c5-9ec5fff0188a","2026-12-21","new"],
 ["大华股份","海外薪酬福利专员",5,"","https://dahua1.zhiye.com/campus/detail?jobAdId=92694ff1-f084-4205-a308-1b6502719a1f","2026-12-18","new"],
 ["海兴电力","人力资源管培生",5,"","https://wecruit.hotjob.cn/SU678f4e116202cc5bfb83d72e/pb/posDetail.html?postId=6aace1e015a82a89c3fa6cef&postType=campus","2026-12-18","new"],
 ["无端科技","招聘 HR",4,"","https://wooduan1.zhiye.com/campus/detail?jobAdId=6d887848-ebbb-42ce-b039-6b6015c05923","2026-12-18","new"]
 ],
 su:[
+["虹科电子","招聘专员",4,"","https://hkaco.zhiye.com/campus/detail?jobAdId=12ea40c4-b13c-41ac-823f-549ce67d7576","2026-12-21","new"],
 ["天孚通信","人事专员",4,"","https://tfcsz.zhiye.com/campus/detail?jobAdId=784ba8dc-743d-4877-85ab-ed238f52be87","2026-12-18","new"],
 ["贝壳","人力资源管理 · 培训课研",4,"","https://ke.zhiye.com/campus/detail?jobAdId=a3eba730-6908-4c53-8e1c-d1e8214afe43","2026-12-18","new"]
 ],
 gz:[
+["黑格科技","HR 管培生",5,"","https://heygears.jobs.feishu.cn/campus/position/7687950628971170090/detail","2026-12-21","new"],
 ["蓝月亮","人资管培生 · 招聘",5,"","https://career.bluemoon.com.cn/campus/position/detail/7691126284345493802","2026-12-18","new"],
 ["王老吉饮料集团","管培生 · 人力资源管理",5,"国企","https://wljhealth1.zhiye.com/campus/detail?jobAdId=93ae7946-d201-4cbc-a8a9-d28ec721156b","2026-12-18","new"],
 ["中国外运","外运空运 · 人力资源管培生",4,"国企","https://sinotrans.zhiye.com/campus/detail?jobAdId=4a9fbc27-2072-43fd-907b-8b533c82a867","2026-12-18","new"],
@@ -134,7 +136,7 @@ for(const k of keys){
  b.id='tab-'+k
  b.setAttribute('role','tab')
  b.setAttribute('aria-controls','panel')
- b.innerHTML=cities[k]+'<i>'+byCity[k].filter(r=>!['closed','pending'].includes(r[6])).length+'</i>'
+ b.innerHTML=cities[k]+'<i>'+byCity[k].filter(r=>r[6]!=='pending').length+'</i>'
  b.onclick=()=>switchCity(k)
  b.onkeydown=e=>{
  const next=({ArrowRight:1,ArrowLeft:-1})[e.key]
@@ -158,7 +160,7 @@ list.replaceChildren()
 let lastGroup=''
 for(const [company,job,score,tag,url,date,status] of results){
 
-const group=status==='pending'?'届别待确认':status==='closed'?'已下线':''
+const group=status==='pending'?'届别待确认':''
 if(group&&lastGroup!==group){
  const divider=document.createElement('div')
  divider.className='group'
@@ -191,14 +193,8 @@ stamp.dateTime=date
 const age=today-Date.parse(date)/86400000
 const fresh=(status==='new'||status==='pending')&&age>=0&&age<7
 if(fresh){const flag=document.createElement('mark');flag.textContent='NEW';stamp.append(flag)}
-stamp.append(date.slice(5).replace('-','.')+(status==='closed'?' 确认下线':' 收录'))
+stamp.append(date.slice(5).replace('-','.')+' 收录')
 a.insertBefore(stamp,a.lastElementChild)
-if(status==='closed'){
- a.classList.add('closed')
- a.removeAttribute('href')
- a.removeAttribute('target')
- a.lastElementChild.textContent='已下线'
-}
 list.append(a)
 }
 if(!list.children.length)list.innerHTML='<p>没有找到匹配的岗位</p>'
