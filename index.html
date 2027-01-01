@@ -66,7 +66,7 @@ mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#0872
 @media(max-width:750px){.group{padding:10px 16px}}
 </style></head>
 <body><main>
-<header><small>CAMPUS　 /　 CLASS OF 2027</small><h1>HR 校招手册</h1><time datetime="2027-01-01">更新于 2027.01.01 · 21:58</time><svg viewBox="0 0 420 220" fill="none" aria-hidden="true"><circle cx="313" cy="90" r="52" fill="#f4af7f"/><path fill="#103f3b" stroke="#91d4b9" stroke-width="2" d="M5 186H40V162H69V136H91V174H104L127 119V75L130 22L134 75V119L158 174H177V132H203V174H214V118L230 89L246 118V174H258V62H291L280 174H302Q300 80 331 19L352 25Q328 95 365 173H382V123H409V186H420M267 70H283L281 87H270ZM25 194H402M107 203H298M182 212H272"/><g fill="#103f3b" stroke="#91d4b9" stroke-width="2"><circle cx="130" cy="120" r="19"/><circle cx="130" cy="74" r="10"/><path d="M130 139V176M119 116H141M319 158Q307 93 339 33"/></g></svg></header>
+<header><small>CAMPUS　 /　 CLASS OF 2027</small><h1>HR 校招手册</h1><time datetime="2027-01-01">更新于 2027.01.01 · 22:02</time><svg viewBox="0 0 420 220" fill="none" aria-hidden="true"><circle cx="313" cy="90" r="52" fill="#f4af7f"/><path fill="#103f3b" stroke="#91d4b9" stroke-width="2" d="M5 186H40V162H69V136H91V174H104L127 119V75L130 22L134 75V119L158 174H177V132H203V174H214V118L230 89L246 118V174H258V62H291L280 174H302Q300 80 331 19L352 25Q328 95 365 173H382V123H409V186H420M267 70H283L281 87H270ZM25 194H402M107 203H298M182 212H272"/><g fill="#103f3b" stroke="#91d4b9" stroke-width="2"><circle cx="130" cy="120" r="19"/><circle cx="130" cy="74" r="10"/><path d="M130 139V176M119 116H141M319 158Q307 93 339 33"/></g></svg></header>
 <nav><section role="tablist" aria-label="工作城市"></section>
 <label><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="M13 13L18 18"/></svg><input type="search" aria-label="搜索公司或岗位" placeholder="搜索公司或岗位"></label></nav>
 <article role="tabpanel" id="panel"><div class="row head"><div>公司</div><div>岗位</div><div>匹配度</div><div>更新记录</div></div><div id="list"></div></article>
@@ -74,6 +74,9 @@ mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#0872
 // 公司、职位、匹配度、标签、官方 JD、记录日期、状态
 const byCity={
 sh:[
+["字节跳动","招聘运营 · 人力与管理部",5,"","https://jobs.bytedance.com/campus/position/7672609741508266293/detail","2027-01-01","new"],
+["字节跳动","组织与人才策略 · 人力与管理部",5,"","https://jobs.bytedance.com/campus/position/7667511619631843637/detail","2027-01-01","new"],
+["字节跳动","HRBP · 人力与管理部",5,"","https://jobs.bytedance.com/campus/position/7667391284950436101/detail","2027-01-01","new"],
 ["柏楚电子","人力资源管培生",5,"","https://fscut.zhiye.com/campus/detail?jobAdId=e6967a28-78a6-48c2-b352-fe1a830a63c2","2027-01-01","new"],
 ["上海发那科","招聘专员",5,"","https://xiaoyuan.zhaopin.com/job/CC120911240J40967750715","2027-01-01","new"],
 ["南孚营销","人力资源管培生 · HRBP / AI HR",5,"","https://zhaopin.nanfu.com/jobs/position/cmucc155r00019n4u1r71bjdp","2026-12-21","new"],
@@ -96,6 +99,7 @@ sh:[
 ["科思创 Covestro","HR Trainee · 浦东",5,"外企","https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/HR-Trainee_JR-2026-02750-1","2026-12-18","pending"]
 ],
 sz:[
+["字节跳动","组织招聘 · 产品/运营/分析/设计",4,"","https://jobs.bytedance.com/campus/position/7667391119591901493/detail","2027-01-01","new"],
 ["佰维存储","人力资源管培生",5,"","https://biwin.zhiye.com/campus/detail?jobAdId=9d9eb521-4918-47c6-bb78-acc8cd8776e6","2027-01-01","new"],
 ["中国外运","外运华南 · 人力资源专员",4,"国企","https://sinotrans.zhiye.com/campus/detail?jobAdId=75d6fd32-ba79-4f20-8ae6-20ef8b25487e","2027-01-01","new"],
 ["南孚营销","人力资源管培生 · HRBP / AI HR",5,"","https://zhaopin.nanfu.com/jobs/position/cmucc155r00019n4u1r71bjdp","2026-12-21","new"],
@@ -116,6 +120,7 @@ sz:[
 ["江波龙","培训专员",4,"","https://longsys.zhiye.com/campus/detail?jobAdId=49a9c962-e45f-4487-b9f8-54b2ae589c10","2026-12-18","new"]
 ],
 hz:[
+["字节跳动","组织招聘 · 产品/运营/分析/设计",4,"","https://jobs.bytedance.com/campus/position/7667391119591901493/detail","2027-01-01","new"],
 ["大华股份","人力资源管培生 · 招聘",5,"","https://dahua1.zhiye.com/campus/detail?jobAdId=c834869a-1605-4675-b47f-7e6fd1698c34","2027-01-01","new"],
 ["中海物业","人力资源岗",4,"国企","https://copm.zhiye.com/campus/detail?jobAdId=26be6a20-05ae-416e-b517-6e64a0f95080","2027-01-01","new"],
 ["九阳股份","人力储备",5,"","https://zhaopin.joyoung.com/campus/detail?jobAdId=202fa4af-90b7-4404-a4d9-66cf8ce0708c","2026-12-21","new"],
@@ -134,6 +139,7 @@ su:[
 ["贝壳","人力资源管理 · 培训课研",4,"","https://ke.zhiye.com/campus/detail?jobAdId=a3eba730-6908-4c53-8e1c-d1e8214afe43","2026-12-18","new"]
 ],
 gz:[
+["字节跳动","HRBP · 人力与管理部",5,"","https://jobs.bytedance.com/campus/position/7667391284950436101/detail","2027-01-01","new"],
 ["4399 游戏","人力资源管培生 · 校园招聘",5,"","https://hr.4399om.com/campus/graduate/?jobType=campus_zhinenglei&jobID=JO20260820003","2026-12-21","new"],
 ["高新兴","人力管培生",5,"","https://gosuncn.zhiye.com/campus/detail?jobAdId=96b011df-f57f-411b-bdfb-71dea965a639","2026-12-21","new"],
 ["4399 游戏","人力资源管培生 · HRBP",5,"","https://hr.4399om.com/campus/graduate/?jobType=campus_zhinenglei&jobID=JO20260725022","2026-12-21","new"],
