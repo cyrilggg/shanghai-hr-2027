@@ -66,7 +66,7 @@ mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#0872
 @media(max-width:750px){.group{padding:10px 16px}}
 </style></head>
 <body><main>
-<header><small>CAMPUS　 /　 CLASS OF 2027</small><h1>HR 校招手册</h1><time datetime="2026-12-21">更新于 2026.12.21 · 23:53</time><svg viewBox="0 0 420 220" fill="none" aria-hidden="true"><circle cx="313" cy="90" r="52" fill="#f4af7f"/><path fill="#103f3b" stroke="#91d4b9" stroke-width="2" d="M5 186H40V162H69V136H91V174H104L127 119V75L130 22L134 75V119L158 174H177V132H203V174H214V118L230 89L246 118V174H258V62H291L280 174H302Q300 80 331 19L352 25Q328 95 365 173H382V123H409V186H420M267 70H283L281 87H270ZM25 194H402M107 203H298M182 212H272"/><g fill="#103f3b" stroke="#91d4b9" stroke-width="2"><circle cx="130" cy="120" r="19"/><circle cx="130" cy="74" r="10"/><path d="M130 139V176M119 116H141M319 158Q307 93 339 33"/></g></svg></header>
+<header><small>CAMPUS　 /　 CLASS OF 2027</small><h1>HR 校招手册</h1><time datetime="2027-01-01">更新于 2027.01.01 · 21:58</time><svg viewBox="0 0 420 220" fill="none" aria-hidden="true"><circle cx="313" cy="90" r="52" fill="#f4af7f"/><path fill="#103f3b" stroke="#91d4b9" stroke-width="2" d="M5 186H40V162H69V136H91V174H104L127 119V75L130 22L134 75V119L158 174H177V132H203V174H214V118L230 89L246 118V174H258V62H291L280 174H302Q300 80 331 19L352 25Q328 95 365 173H382V123H409V186H420M267 70H283L281 87H270ZM25 194H402M107 203H298M182 212H272"/><g fill="#103f3b" stroke="#91d4b9" stroke-width="2"><circle cx="130" cy="120" r="19"/><circle cx="130" cy="74" r="10"/><path d="M130 139V176M119 116H141M319 158Q307 93 339 33"/></g></svg></header>
 <nav><section role="tablist" aria-label="工作城市"></section>
 <label><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="M13 13L18 18"/></svg><input type="search" aria-label="搜索公司或岗位" placeholder="搜索公司或岗位"></label></nav>
 <article role="tabpanel" id="panel"><div class="row head"><div>公司</div><div>岗位</div><div>匹配度</div><div>更新记录</div></div><div id="list"></div></article>
@@ -74,8 +74,9 @@ mark{font:700 10px/1.7 Arial;letter-spacing:.04em;background:#ddf5e8;color:#0872
 // 公司、职位、匹配度、标签、官方 JD、记录日期、状态
 const byCity={
 sh:[
+["柏楚电子","人力资源管培生",5,"","https://fscut.zhiye.com/campus/detail?jobAdId=e6967a28-78a6-48c2-b352-fe1a830a63c2","2027-01-01","new"],
+["上海发那科","招聘专员",5,"","https://xiaoyuan.zhaopin.com/job/CC120911240J40967750715","2027-01-01","new"],
 ["南孚营销","人力资源管培生 · HRBP / AI HR",5,"","https://zhaopin.nanfu.com/jobs/position/cmucc155r00019n4u1r71bjdp","2026-12-21","new"],
-["永赢基金","人事经理",5,"","https://wecruit.hotjob.cn/SU628a429c0dcad41af38720c0/pb/posDetail.html?postId=6a9e13dbded00b8cb6931251&postType=campus","2026-12-21","new"],
 ["米哈游","人力资源（统招）",5,"","https://jobs.mihoyo.com/#/campus/position/9221","2026-12-21","new"],
 ["申能保险","管培生 · 人力资源",5,"国企","https://shenergy.zhiye.com/custom/campusxq?hideMenu=1&jobAdId=87a57e16-c0c2-458e-921c-128f46ef058b","2026-12-21","new"],
 ["中芯国际","人力资源 · 张江",4,"","https://smics.m.zhiye.com/campusxq.html?adId=390852383&jc=2","2026-12-21","new"],
@@ -83,10 +84,8 @@ sh:[
 ["森马服饰","人力资源校招生 · 数字化",4,"","https://app.mokahr.com/campus-recruitment/senma/142913?locale=zh-CN#/job/802f7abd-61ae-48e2-a606-5dc92764c043","2026-12-21","new"],
 ["圣湘生物","人力管培生",4,"","https://sansurehr.zhiye.com/campus/detail?jobAdId=268bec59-fc52-4b73-884f-b67cf6ac3d81","2026-12-21","new"],
 ["先声药业","人力资源管培生 · 人才招聘",5,"","https://wecruit.hotjob.cn/SU61458d83bef57c54dcb4e43f/pb/posDetail.html?postId=6abbc80e15a82a89c30d0f0b&postType=campus","2026-12-21","new"],
-["MiniMax","AI Talent Partner · 招聘运营",4,"","https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7670898993803970825/detail","2026-12-21","new"],
 ["虹科电子","招聘专员",4,"","https://hkaco.zhiye.com/campus/detail?jobAdId=12ea40c4-b13c-41ac-823f-549ce67d7576","2026-12-21","new"],
 ["德州仪器 TI","人力资源培训生项目",5,"外企","https://careers.ti.com/en/sites/CX/jobs/preview/25011767/?location=Shanghai%2C+China&locationId=100001675428757&locationLevel=state&mode=location","2026-12-16","original"],
-["博世 Bosch","JMP · HR Business Partner",4,"外企","https://jobs.bosch.com/zh-cn/job/REF302519B-jmp-human-resource-business-partner-c","2026-12-18","new"],
 ["携程集团","全球人力资源管培生",5,"","https://job.ctrip.com/#/campus/job-detail/MJ036687","2026-12-16","original"],
 ["中外运集运","人事管理 · 招聘与外事",5,"国企","https://www.iguopin.com/job/detail?id=230386405920998225","2026-12-18","new"],
 ["上海数据集团","人力资源专员",5,"国企","https://sdata.zhiye.com/campus/detail?jobAdId=7afa48e3-7865-4795-ac1b-53266c919d1f","2026-12-16","original"],
@@ -97,16 +96,15 @@ sh:[
 ["科思创 Covestro","HR Trainee · 浦东",5,"外企","https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/HR-Trainee_JR-2026-02750-1","2026-12-18","pending"]
 ],
 sz:[
+["佰维存储","人力资源管培生",5,"","https://biwin.zhiye.com/campus/detail?jobAdId=9d9eb521-4918-47c6-bb78-acc8cd8776e6","2027-01-01","new"],
+["中国外运","外运华南 · 人力资源专员",4,"国企","https://sinotrans.zhiye.com/campus/detail?jobAdId=75d6fd32-ba79-4f20-8ae6-20ef8b25487e","2027-01-01","new"],
 ["南孚营销","人力资源管培生 · HRBP / AI HR",5,"","https://zhaopin.nanfu.com/jobs/position/cmucc155r00019n4u1r71bjdp","2026-12-21","new"],
 ["紫光同创","人力资源专员",5,"","https://xym.51job.com/wechat/vuectmjobs/#/detail?id=d07b2450-a61b-4cfe-a05a-b5ea2d00a8f3&JobID=daca5543-e5a1-453a-b9d9-7325204e79a6","2026-12-21","new"],
 ["万科企业","人力资源岗",5,"","https://app.mokahr.com/campus-recruitment/vanke/172690?locale=zh-CN#/job/8caa609d-f73b-4479-b4a1-bf97583014b4","2026-12-21","new"],
 ["顺丰科技","人力资源岗",5,"","https://campus.sf-express.com/m/?channelSource=1#/positionDetail/2259","2026-12-21","new"],
 ["TCL 华星","人力资源类 · 本硕",5,"","https://wecruit.hotjob.cn/SU64893571bef57c16d356b99e/pb/posDetail.html?postId=6a85551a68cc6f624f464dc8&postType=campus","2026-12-21","new"],
-["寒武纪","人事专员",4,"","https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/8d66b666-24a3-4493-a2bd-d34707595ee1","2026-12-21","new"],
 ["深信服","人力资源管培生",4,"","https://app.mokahr.com/campus-recruitment/sangfor/27944?locale=zh-CN#/job/a45914d2-cc75-4f50-bb41-cf1601c340c8","2026-12-21","new"],
 ["深南电路","人力资源岗",4,"","https://scc.zhiye.com/campus/detail/detail?jobAdId=8181e4af-ef1c-4170-b655-6c9f18b8c96f","2026-12-21","new"],
-["广和通","人力管培生",5,"","https://fibocom.zhiye.com/campus/detail?jobAdId=0f47c546-9093-4dff-8ec3-bc9442e7749a","2026-12-21","new"],
-["华润数科","助理人力资源经理",5,"国企","https://wecruit.hotjob.cn/SU61bc040c0dcad45571a5e8fc/pb/posDetail.html?postId=6aacb484f0cfabf2b4c89416&postType=campus","2026-12-21","new"],
 ["第一创业证券","人力资源岗 · 薪酬及数字化",4,"","https://wecruit.hotjob.cn/SU62061b902f9d245151c61b30/mc/detail?postId=6a9e2b0438cb5261fe56487a&recruitType=campus&distance=0","2026-12-21","new"],
 ["招商金科","人力资源专员",5,"国企","https://cmhk.zhiye.com/campus/detail?jobAdId=f5a52200-c938-41f7-bab8-b205ac584fbb","2026-12-18","new"],
 ["金蝶国际","HR 业务伙伴",5,"","https://app.mokahr.com/campus-recruitment/kingdeehr/166565#/job/5c7f5371-0255-4850-b611-06b2d08a7fae","2026-12-18","new"],
@@ -118,6 +116,8 @@ sz:[
 ["江波龙","培训专员",4,"","https://longsys.zhiye.com/campus/detail?jobAdId=49a9c962-e45f-4487-b9f8-54b2ae589c10","2026-12-18","new"]
 ],
 hz:[
+["大华股份","人力资源管培生 · 招聘",5,"","https://dahua1.zhiye.com/campus/detail?jobAdId=c834869a-1605-4675-b47f-7e6fd1698c34","2027-01-01","new"],
+["中海物业","人力资源岗",4,"国企","https://copm.zhiye.com/campus/detail?jobAdId=26be6a20-05ae-416e-b517-6e64a0f95080","2027-01-01","new"],
 ["九阳股份","人力储备",5,"","https://zhaopin.joyoung.com/campus/detail?jobAdId=202fa4af-90b7-4404-a4d9-66cf8ce0708c","2026-12-21","new"],
 ["古茗科技","人力管培生 · HRBP",5,"","https://app.mokahr.com/campus-recruitment/guming/39377#/job/79033a79-c544-48d0-adae-4e8edc82f7a7","2026-12-21","new"],
 ["康恩贝","人力资源管培生",5,"国企","https://campus.51job.com/conba2027/m/p3.html#:~:text=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%AE%A1%E5%9F%B9%E7%94%9F","2026-12-21","new"],
@@ -127,6 +127,7 @@ hz:[
 ["无端科技","招聘 HR",4,"","https://wooduan1.zhiye.com/campus/detail?jobAdId=6d887848-ebbb-42ce-b039-6b6015c05923","2026-12-18","new"]
 ],
 su:[
+["长城国际 · 中国电子","研发 HRBP 助理",5,"国企","https://career.cec.com.cn/positionDetail?id=878765465499968","2027-01-01","new"],
 ["TCL 华星","人力资源类 · 本硕",5,"","https://wecruit.hotjob.cn/SU64893571bef57c16d356b99e/pb/posDetail.html?postId=6a85551a68cc6f624f464dc8&postType=campus","2026-12-21","new"],
 ["虹科电子","招聘专员",4,"","https://hkaco.zhiye.com/campus/detail?jobAdId=12ea40c4-b13c-41ac-823f-549ce67d7576","2026-12-21","new"],
 ["天孚通信","人事专员",4,"","https://tfcsz.zhiye.com/campus/detail?jobAdId=784ba8dc-743d-4877-85ab-ed238f52be87","2026-12-18","new"],
